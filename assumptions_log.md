@@ -25,3 +25,9 @@ results depend on it. "Sensitivity" is filled in once the analysis is run.
 | A18 | Cluster-robust SEs only when >= 10 clusters, else heteroskedasticity-robust (HC1) | Cluster SEs are biased downward with few clusters | Steps 3-4 | Note affected segments (e.g. luxury with few models) |
 | A19 | H3 windows: "young" = 2-5 years, "near limit" = 7-10 years; age 6 excluded | Delhi diesel limit is 10 years; buyers discount cars with little legal life left | H3 | Re-run with 8-10 as near limit |
 | A20 | Same-state city pairs face no re-registration cost; inter-state pairs do | State road tax applies on re-registration | H2 | n/a (structural) |
+| A21 | Refurbishment multiplier by tier: mass 1.0, premium-mass 1.3, luxury 2.5 x base Rs 25,000 | Parts and labour cost scale with segment; no public breakdown | Step 5 | Tornado on refurb; re-run with luxury 2.0 / 3.5 |
+| A22 | Transport multiplier by tier: 1.0 / 1.25 / 1.8 | Quotes: SUVs and luxury cars cost more to move (NoBroker) | Step 5 | Small effect vs road tax |
+| A23 | Representative cars: Rs 5 lakh, 5 years old, mass market; tier segments priced at Rs 5 / 8 / 15 lakh | Close to the 2025 average used-car selling price (~Rs 5.5 lakh, Cars24 report) | Step 5 | Break-even shown across price points |
+| A24 | Retail costs are fixed per car and independent of age | No public data on refurbishment by age | Step 5 | Older cars need wider spreads than shown (flagged in summary) |
+| A25 | Re-registration tax = state rate x ex-showroom x max(0, 1 - age/15); ex-showroom backed out with the Autocar India-Spinny 2026 retention curve | Matches West Bengal's published age schedule within 3 pp | Step 5 | Refund recovery 0-80%; state rates low/high |
+| A26 | Cost inputs vary independently in the Monte Carlo | Simplification; costs may be correlated (e.g. older cars need more refurb and sell slower) | Step 5 | Correlation would widen the tails |

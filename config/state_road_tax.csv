@@ -1,0 +1,10 @@
+state,low,base,high,confidence,source
+Delhi,4,7,12.5,medium,"Indicative 4-12.5% (MyMotor 2026); 4% petrol up to Rs 6 lakh (Bajaj Allianz 2026); base = mid slab"
+Maharashtra,11,12,15,high,"Official schedule: petrol 11-13%, diesel 13-15% by value slab (MyMotor 2026)"
+Karnataka,14.4,15.5,20,high,"14% for Rs 5-10 lakh from 1 Apr 2026 (Spinny) plus 11% cess on the tax"
+Tamil Nadu,12,13,18,high,"12% up to Rs 5 lakh, 13% Rs 5-10 lakh (Bajaj Allianz 2026)"
+Telangana,13,14,18,medium,"13%/14%/18% slabs (MotoMotar 2026)"
+Kerala,13,13,22,medium,"~13% on a Rs 8 lakh car; up to 22% for premium cars (MotoMotar; Shriram GI 2026)"
+West Bengal,10,10,15,low,"10-15% on a Rs 10 lakh car (Spinny); schedule is engine/value based"
+Rajasthan,6,8,10,low,"6% petrol up to 800cc (Spinny); higher for larger engines; base is an estimate"
+Gujarat,6,6,6,medium,"~6% (MotoMotar; OLX 2025)"

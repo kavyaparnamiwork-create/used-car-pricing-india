@@ -16,6 +16,9 @@ systematic price differences could support a profitable resale business.
 | `run_pricing_model.py` | Runs Step 3, writes tables, charts and `outputs/step3/summary.md` |
 | `src/inefficiency.py` | Step 4: controlled city gaps, Delhi triple difference, dealer premium, residual structure, liquidity, opportunity screen |
 | `run_inefficiency.py` | Runs Step 4, writes tables, charts, `outputs/step4/summary.md` and `opportunity_screen.csv` |
+| `config/` | Step 5 cost assumptions and state road-tax rates, each with low/base/high and a source |
+| `src/unit_economics.py` | Step 5: retail deal and relocation P&L, break-even, tornado, Monte Carlo, calibration |
+| `run_unit_economics.py` | Runs Step 5 (works without the Kaggle data; nets Step 4 spreads when present) |
 | `run_all.sh` | Runs cleaning, Steps 3-4 and all tests in order |
 | `tests/` | Unit tests (cleaning) and parameter-recovery tests on simulated data (Steps 3-4) |
 | `notebooks/` | EDA, pricing model, inefficiency analysis, unit economics (next steps) |

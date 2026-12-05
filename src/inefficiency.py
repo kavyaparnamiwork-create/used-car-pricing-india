@@ -315,6 +315,7 @@ def opportunity_screen(city: dict | None, seller: dict | None, resid_city: dict 
             if r.q_bh < 0.05:
                 rows.append({"type": "Geographic" + (" (same state)" if r.same_state else " (inter-state)"),
                              "description": f"Buy in {r.buy_city}, sell in {r.sell_city}",
+                             "buy_city": r.buy_city, "sell_city": r.sell_city,
                              "gross_spread_pct": r.gross_gap_pct, "ci_low_pct": r.ci_low_pct,
                              "ci_high_pct": r.ci_high_pct, "n": r.n_buy + r.n_sell, "q_bh": r.q_bh})
     if seller is not None:
@@ -330,8 +331,8 @@ def opportunity_screen(city: dict | None, seller: dict | None, resid_city: dict 
                          "description": f"{r.model_grp} in {getattr(r, 'city', '')} listed below model value",
                          "gross_spread_pct": -r.mean_pct, "ci_low_pct": np.nan, "ci_high_pct": np.nan,
                          "n": r.n, "q_bh": r.q_bh})
-    out = pd.DataFrame(rows, columns=["type", "description", "gross_spread_pct", "ci_low_pct",
-                                      "ci_high_pct", "n", "q_bh"])
+    out = pd.DataFrame(rows, columns=["type", "description", "buy_city", "sell_city",
+                                      "gross_spread_pct", "ci_low_pct", "ci_high_pct", "n", "q_bh"])
     return out.sort_values("gross_spread_pct", ascending=False).reset_index(drop=True)
 
 
