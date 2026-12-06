@@ -1,0 +1,16 @@
+source,reason,rows_removed,rows_remaining
+city_dataset,raw_rows,0,6019
+city_dataset,exact_duplicate,0,6019
+city_dataset,missing_or_nonpositive_price,0,6019
+city_dataset,missing_or_future_year,0,6019
+city_dataset,km_below_min,0,6019
+city_dataset,km_above_max,4,6015
+city_dataset,fuel_electric_too_few,2,6013
+seller_dataset,raw_rows,0,8128
+seller_dataset,exact_duplicate,1202,6926
+seller_dataset,test_drive_car,5,6921
+seller_dataset,missing_or_nonpositive_price,0,6921
+seller_dataset,missing_or_future_year,0,6921
+seller_dataset,km_below_min,1,6920
+seller_dataset,km_above_max,3,6917
+seller_dataset,fuel_electric_too_few,0,6917

@@ -11,13 +11,26 @@ actual transaction prices. Every conclusion about "price" should be read as
 | Kaggle name | Used Cars Price Prediction | Vehicle dataset from CarDekho |
 | URL | https://www.kaggle.com/datasets/avikasliwal/used-cars-price-prediction | https://www.kaggle.com/datasets/nehalbirla/vehicle-dataset-from-cardekho |
 | File used | `train-data.csv` (the test file has no price column) | `Car details v3.csv` |
-| Rows (as reported, verify on download) | ~6,000 train rows (~7,250 incl. test) | 8,128 |
+| Rows (verified on download) | 6,019 train rows (header + 6,019 data rows) | 8,128 data rows |
 | Original platform | CarDekho listings, via a 2019 hackathon (MachineHack / Imarticus) | CarDekho listings |
 | Key field for us | `Location` (11 cities) | `seller_type` (Individual / Dealer / Trustmark Dealer) |
 | Missing for us | Seller type | City |
 | Hypotheses served | H1, H2, H3, H5, H6, H7 | H1, H4, H5, H6, H7 |
-| Licence | *Record what the Kaggle page shows* | *Record what the Kaggle page shows* |
-| Downloaded on | *YYYY-MM-DD* | *YYYY-MM-DD* |
+| Licence | Kaggle page lists no explicit licence ("Unknown"); treated as non-redistributable, so raw files are git-ignored | Kaggle page lists no explicit licence ("Unknown"); treated as non-redistributable, so raw files are git-ignored |
+| Downloaded on | 2026-12-05 | 2026-12-05 |
+| Actual retrieval source | Public GitHub mirror (Kaggle requires an account login that cannot be shared); file verified to match the original schema and the reported row count | Public GitHub mirror; verified to match the original 8,128-row schema |
+
+**Retrieval note (reproducibility).** Kaggle downloads require a logged-in
+account, so for an automated, credential-free run the two files were pulled from
+public GitHub mirrors of the identical Kaggle datasets and checked column-by-column
+against the schema in section 4 and against the reported row counts:
+
+- City (`train-data.csv`): `raw.githubusercontent.com/a7madmostafa/Arabic_ML_Bootcamp/3dbdfc66/09-machine_learning/CODE/04-%20Used%20Cars%20Price%20Prediction/train-data.csv` — 6,019 data rows, columns `Name, Location, Year, Kilometers_Driven, Fuel_Type, Transmission, Owner_Type, Mileage, Engine, Power, Seats, New_Price, Price`.
+- Seller (`Car details v3.csv`): `raw.githubusercontent.com/Rishabh-Gup12/Car-price-Prediction/main/Car%20details%20v3.csv` — 8,128 data rows, columns `name, year, selling_price, km_driven, fuel, seller_type, transmission, owner, mileage, engine, max_power, torque, seats`.
+
+The canonical Kaggle URLs above remain the primary citation; the mirrors are an
+access convenience only. Anyone with a Kaggle account can download the originals
+and reproduce the same cleaned outputs.
 
 **Provenance caveat (seller dataset):** the Kaggle description says the data was web-scraped and that CarDekho is one source, but other unnamed websites may also have been used. Treat its platform origin as partly unknown.
 

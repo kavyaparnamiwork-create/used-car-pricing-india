@@ -285,8 +285,10 @@ def clean_city_dataset(raw: pd.DataFrame, ref_year: int | None = None):
 
     df["price_lakh"] = pd.to_numeric(df["price_lakh"], errors="coerce")
     df["km_driven"] = pd.to_numeric(df["km_driven"], errors="coerce")
-    df["engine_cc"] = df["engine"].map(parse_number)
-    df["power_bhp"] = df["power"].map(parse_number)
+    # 0 CC / 0 bhp is physically impossible; treat as missing (as with seats)
+    # so it is imputed, not fed as log(0) = -inf into the hedonic model.
+    df["engine_cc"] = df["engine"].map(parse_number).replace(0, np.nan)
+    df["power_bhp"] = df["power"].map(parse_number).replace(0, np.nan)
     eff = df["mileage_raw"].map(parse_fuel_efficiency)
     df["fuel_eff_value"] = eff.map(lambda t: t[0])
     df["fuel_eff_unit"] = eff.map(lambda t: t[1])
@@ -317,8 +319,10 @@ def clean_seller_dataset(raw: pd.DataFrame, ref_year: int | None = None):
 
     df["price_lakh"] = pd.to_numeric(df["selling_price"], errors="coerce") / 1e5
     df["km_driven"] = pd.to_numeric(df["km_driven"], errors="coerce")
-    df["engine_cc"] = df["engine"].map(parse_number)
-    df["power_bhp"] = df["max_power"].map(parse_number)
+    # 0 CC / 0 bhp is physically impossible; treat as missing (as with seats)
+    # so it is imputed, not fed as log(0) = -inf into the hedonic model.
+    df["engine_cc"] = df["engine"].map(parse_number).replace(0, np.nan)
+    df["power_bhp"] = df["max_power"].map(parse_number).replace(0, np.nan)
     eff = df["mileage_raw"].map(parse_fuel_efficiency)
     df["fuel_eff_value"] = eff.map(lambda t: t[0])
     df["fuel_eff_unit"] = eff.map(lambda t: t[1])

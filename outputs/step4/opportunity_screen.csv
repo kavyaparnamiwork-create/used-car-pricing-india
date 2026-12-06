@@ -1,0 +1,53 @@
+type,description,buy_city,sell_city,gross_spread_pct,ci_low_pct,ci_high_pct,n,q_bh
+Geographic (inter-state),"Buy in Kolkata, sell in Bangalore",Kolkata,Bangalore,48.4193376655105,43.845542167939456,53.13856419235306,892,2.854179782974687e-104
+Geographic (inter-state),"Buy in Kolkata, sell in Hyderabad",Kolkata,Hyderabad,43.98893517512483,39.9782583144279,48.114526516646336,1276,8.905250631653547e-108
+Geographic (inter-state),"Buy in Kolkata, sell in Coimbatore",Kolkata,Coimbatore,43.37178361194274,38.06747856686128,48.87987054906225,1170,3.374865066193223e-66
+Geographic (inter-state),"Buy in Kolkata, sell in Chennai",Kolkata,Chennai,32.21085240823945,28.77367061657219,35.73977825451353,1024,1.0096534407906334e-78
+Geographic (inter-state),"Buy in Delhi, sell in Bangalore",Delhi,Bangalore,28.984482060856887,25.468225583825,32.59928189063592,912,3.265269215448707e-62
+Geographic (inter-state),"Buy in Kolkata, sell in Ahmedabad",Kolkata,Ahmedabad,26.346260006703748,21.965486616341746,30.88438262782043,758,3.906580696594201e-35
+Geographic (inter-state),"Buy in Mumbai, sell in Bangalore",Mumbai,Bangalore,26.192884137897554,22.758419548530906,29.723436205899034,1147,1.595298169329291e-53
+Geographic (inter-state),"Buy in Delhi, sell in Hyderabad",Delhi,Hyderabad,25.13422117483004,21.8764105262917,28.479114550664807,1296,3.218465363796363e-54
+Geographic (inter-state),"Buy in Delhi, sell in Coimbatore",Delhi,Coimbatore,24.59788287833735,20.344822927526216,29.001248579783812,1190,1.9530035049645464e-32
+Geographic (inter-state),"Buy in Kolkata, sell in Kochi",Kolkata,Kochi,24.141287690720237,19.8287279435859,28.6090537217881,1185,1.59168486268073e-30
+Geographic (inter-state),"Buy in Kolkata, sell in Jaipur",Kolkata,Jaipur,23.197933961937125,19.43161041688315,27.083030024555853,947,5.556827137486988e-36
+Geographic (inter-state),"Buy in Mumbai, sell in Hyderabad",Mumbai,Hyderabad,22.425954053534227,19.436864487259808,25.48985014184495,1531,6.989195527713922e-51
+Geographic (inter-state),"Buy in Kolkata, sell in Pune",Kolkata,Pune,22.222306910370794,19.024722547587203,25.505793979233225,1156,2.276522530162342e-44
+Geographic (inter-state),"Buy in Mumbai, sell in Coimbatore",Mumbai,Coimbatore,21.901223671812154,18.072321041205043,25.85429168872988,1425,2.64100964965689e-31
+Geographic (inter-state),"Buy in Pune, sell in Bangalore",Pune,Bangalore,21.433919402577438,18.00977584141834,24.957417098119272,980,1.4002850739854038e-36
+Geographic (inter-state),"Buy in Jaipur, sell in Bangalore",Jaipur,Bangalore,20.472261906084977,16.763755410660085,24.29855341431835,771,3.939887994333849e-29
+Geographic (inter-state),"Buy in Kochi, sell in Bangalore",Kochi,Bangalore,19.556789224931713,15.93402764250973,23.292756582654995,1009,7.122203058057574e-28
+Geographic (inter-state),"Buy in Pune, sell in Hyderabad",Pune,Hyderabad,17.809047149401415,14.984222582999207,20.703269357077314,1364,2.8737667310091634e-36
+Geographic (inter-state),"Buy in Kolkata, sell in Mumbai",Kolkata,Mumbai,17.613079912909303,14.669635391963753,20.632079445591557,1323,4.851022355682808e-33
+Geographic (inter-state),"Buy in Ahmedabad, sell in Bangalore",Ahmedabad,Bangalore,17.47030553784148,13.392715056044535,21.69452575796882,582,3.8366307027080615e-18
+Geographic (inter-state),"Buy in Pune, sell in Coimbatore",Pune,Coimbatore,17.304105311219065,13.370775178633076,21.373899941886965,1258,5.472116842681654e-19
+Geographic (inter-state),"Buy in Jaipur, sell in Hyderabad",Jaipur,Hyderabad,16.876095681613656,13.852215473941065,19.980289227698613,1155,4.3614736168654466e-29
+Geographic (inter-state),"Buy in Jaipur, sell in Coimbatore",Jaipur,Coimbatore,16.375152570528062,11.901457081926669,21.02770141677681,1049,1.3719385445937056e-13
+Geographic (inter-state),"Buy in Kochi, sell in Hyderabad",Kochi,Hyderabad,15.987950385895866,12.782127550981514,19.284898475068335,1393,1.1988871443031602e-23
+Geographic (inter-state),"Buy in Kochi, sell in Coimbatore",Kochi,Coimbatore,15.490813957989902,12.687884971392638,18.36346127239057,1287,2.40278906522438e-28
+Geographic (inter-state),"Buy in Kolkata, sell in Delhi",Kolkata,Delhi,15.067592080948122,12.076041164503138,18.138993934245406,1088,6.37317409453083e-24
+Geographic (inter-state),"Buy in Delhi, sell in Chennai",Delhi,Chennai,14.898426235626205,11.992474370052687,17.879780991371863,1044,1.1559496299941534e-24
+Geographic (inter-state),"Buy in Ahmedabad, sell in Hyderabad",Ahmedabad,Hyderabad,13.963749435468053,10.478362037589672,17.559094340764545,966,9.541454340274974e-16
+Geographic (inter-state),"Buy in Ahmedabad, sell in Coimbatore",Ahmedabad,Coimbatore,13.475288943523655,9.355883998286929,17.749870697564795,860,5.945993049045435e-11
+Geographic (inter-state),"Buy in Mumbai, sell in Chennai",Mumbai,Chennai,12.411691374921553,9.572154302562197,15.324814394701791,1279,3.094521749863238e-18
+Geographic (inter-state),"Buy in Chennai, sell in Bangalore",Chennai,Bangalore,12.259572464764567,9.815161543482231,14.758394313173028,848,2.3534537501580403e-23
+Geographic (inter-state),"Buy in Delhi, sell in Ahmedabad",Delhi,Ahmedabad,9.801776261922,6.1622829166453785,13.566040019499503,778,1.101066340747131e-07
+Segment mispricing,Maruti Swift in Kochi listed below model value,,,9.275863342502543,,,18,0.007871495286175851
+Geographic (inter-state),"Buy in Chennai, sell in Hyderabad",Chennai,Hyderabad,8.908559737983634,6.665263803330168,11.199034824227748,1232,4.753721522520237e-15
+Geographic (same state),"Buy in Chennai, sell in Coimbatore",Chennai,Coimbatore,8.441766315249733,4.854481393380983,12.151779545338215,1126,3.9680926739083905e-06
+Geographic (inter-state),"Buy in Pune, sell in Chennai",Pune,Chennai,8.172440653729062,5.465396905860254,10.94896772094116,1112,2.928004227831294e-09
+Geographic (inter-state),"Buy in Delhi, sell in Kochi",Delhi,Kochi,7.885535315094572,4.781448693767443,11.081578612654152,1205,6.524713442822825e-07
+Channel,"Buy from individuals, retail as dealer: fuel=Petrol",,,7.491331870051998,3.536775890383481,11.59693092462646,3071,0.0015103076387747146
+Geographic (inter-state),"Buy in Mumbai, sell in Ahmedabad",Mumbai,Ahmedabad,7.425347674137295,3.935523226346671,11.03234933235937,1013,3.2018503334540636e-05
+Geographic (inter-state),"Buy in Jaipur, sell in Chennai",Jaipur,Chennai,7.31580324154375,4.200387316482379,10.524364850955092,903,4.345135257398821e-06
+Geographic (inter-state),"Buy in Delhi, sell in Jaipur",Delhi,Jaipur,7.065709583345958,4.002144706585664,10.219517115972621,967,6.433974590194683e-06
+Geographic (inter-state),"Buy in Kochi, sell in Chennai",Kochi,Chennai,6.500306922563381,3.111425943391888,10.000567549391914,1141,0.00018768609922347127
+Geographic (inter-state),"Buy in Delhi, sell in Pune",Delhi,Pune,6.2178365776433875,3.727113573155272,8.768367484534089,1176,1.128594307517039e-06
+Geographic (inter-state),"Buy in Mumbai, sell in Kochi",Mumbai,Kochi,5.550579733686933,2.7710575267100745,8.40527625418166,1440,0.00010437473913218329
+Geographic (inter-state),"Buy in Mumbai, sell in Jaipur",Mumbai,Jaipur,4.748497406209684,1.8811225210650928,7.696572606864227,1202,0.0013927834876285073
+Geographic (inter-state),"Buy in Ahmedabad, sell in Chennai",Ahmedabad,Chennai,4.641682627744204,0.8483239777967944,8.57772654284583,714,0.01937255832740873
+Channel,"Buy from individuals, retail as dealer: age_band=0-2",,,4.1505783394026,1.0557341170584822,7.34020254473593,1013,0.025084587462170765
+Geographic (same state),"Buy in Mumbai, sell in Pune",Mumbai,Pune,3.918974829053501,1.3650183627516688,6.537279861923184,1411,0.003157037512992707
+Geographic (inter-state),"Buy in Coimbatore, sell in Bangalore",Coimbatore,Bangalore,3.5206049101193626,0.44278422746086843,6.692737794768866,994,0.029095830101508367
+Geographic (inter-state),"Buy in Pune, sell in Ahmedabad",Pune,Ahmedabad,3.3741411045016267,0.1346918411549547,6.718389527228985,846,0.04735495993525644
+Channel,"Buy from individuals, retail as dealer: brand_tier=mass",,,3.3123683341472088,1.1452947779893918,5.525872204321192,5768,0.011938103456935769
+Geographic (inter-state),"Buy in Hyderabad, sell in Bangalore",Hyderabad,Bangalore,3.0769048225804507,0.804393200785225,5.400647436470529,1100,0.009578779640372504
