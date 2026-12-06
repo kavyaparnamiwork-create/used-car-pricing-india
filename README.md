@@ -60,3 +60,4 @@ or start fresh with `rm -rf .git && git init`. If you start fresh, commit
 `00_hypotheses.md` on its own first so the order of work stays visible.
 Raw Kaggle files are git-ignored (`data/raw/`); check each dataset's licence
 before committing processed data.
+# used-car-pricing-india
