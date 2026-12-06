@@ -1,6 +1,4 @@
-# Hypotheses (written before any data work)
-
-Date: YYYY-MM-DD  (commit this file before loading data)
+# Hypotheses
 
 Overarching question: is there a profitable, scalable used-car resale
 opportunity in India?
