@@ -1,5 +1,4 @@
 # Raw Kaggle data: non-redistributable (licence "Unknown"). Never publish.
-data/raw/*
 !data/raw/.gitkeep
 # Processed data is derived from the raw Kaggle files, so it is equally
 # non-redistributable. Reproduce it locally with `python run_cleaning.py`.
